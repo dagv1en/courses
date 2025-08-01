@@ -1,0 +1,272 @@
+:root,
+html,
+body {
+  min-height: 100dvh;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: url("./assets/bg.jpg");
+  color: #ffffff;
+}
+
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.background {
+  background-color: rgba(0, 0, 0, 0.7);
+  height: 100%;
+}
+
+.header {
+  padding: 30px 0;
+}
+
+.header__content {
+  display: flex;
+  justify-content: center;
+}
+
+.main__chart {
+  padding: 30px 0;
+  border-bottom: 1px solid #ffffff;
+}
+
+.main__chart__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.canvas__block {
+  width: 100%;
+  height: 300px;
+}
+
+.main__spendings {
+  padding: 30px 0;
+}
+
+.main__spendings__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.main__spendings__content__spendings {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  list-style: none;
+  width: 100%;
+}
+
+.spending {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 5px 0;
+  gap: 30px;
+}
+
+.spending__data {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.spending__delete {
+  transition: 0.3s;
+  background: url("./assets/trash-inactive.svg") no-repeat center;
+  height: 30px;
+  width: 30px;
+  border: none;
+}
+
+.spending__delete:hover {
+  scale: 1.1;
+}
+
+.spending__delete:active {
+  scale: 0.9;
+}
+
+.spending:not(:last-child) {
+  border-bottom: 1px solid #ffffff;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+}
+
+.main__spendings__content__add {
+  border: none;
+  background-color: inherit;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.main__spendings__content__add__plus {
+  border: 3px solid #04ff2c;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+  background-color: inherit;
+  color: #04ff2c;
+}
+
+.main__spendings__content__add__text {
+  text-align: left;
+}
+
+.main__spendings__content__add__text p {
+  font-size: 20px;
+}
+
+.main__spendings__content__add__text span {
+  margin-top: 5px;
+  display: block;
+  opacity: 0.5;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal__content {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.add__spending__form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.add__spending__form h2 {
+  color: black;
+}
+
+.add__spending__form input {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #868686;
+}
+
+.add__spending__form input:active {
+  border: 1px solid #000000;
+}
+
+.add__spending__form button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  transition: 0.1s;
+}
+
+.add__spending__form button:hover {
+  scale: 1.1;
+}
+
+.add__spending__form button:active {
+  scale: 0.9;
+}
+
+@media (min-width: 768px) {
+  .canvas__block {
+    height: 100%;
+  }
+  .main {
+    flex-direction: row;
+    width: 100%;
+  }
+  .main section {
+    width: 50%;
+  }
+  .main__chart {
+    padding: 30px 0;
+    border:none
+  }
+}
+
+.calc{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  border-bottom: 1px solid white;
+  padding: 30px 0;
+}
+
+.calc h1{
+  width: 100%;
+  text-align: center;
+}
+
+.calc__block{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.calcButton{
+  font-size: 50px;
+  background: inherit;
+  color: white;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  margin-left: 15px;
+}
+
+.calcDisplay{
+  font-size: 50px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  width: 100%;
+}
